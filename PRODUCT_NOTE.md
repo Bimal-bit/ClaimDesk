@@ -1,6 +1,6 @@
 # Product note: ClaimDesk (one page)
 
-Name: <your name>
+Name: Bimal K L
 
 ## 1. Who I'm building for
 
